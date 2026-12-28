@@ -5,7 +5,7 @@ An interactive comparison of how three freshwater studies **interpret, operation
 
 ## Live app
 
-**https://YOUR-USERNAME.github.io/ecoaire-biotic-resistance/**
+**https://zinebabercha.github.io/biotic-resistance-hoce/**
 
 Static site (HTML, CSS and vanilla JavaScript), with no backend and no build step. The data lives in [`data/studies.json`](data/studies.json).
 
