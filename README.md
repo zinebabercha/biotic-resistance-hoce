@@ -111,7 +111,7 @@ I used **Claude (Anthropic via claude.ai)** as an assistant throughout:
 - **Code:** drafting the web app, tests, scripts, license and this README.
 - **Writing:** rephrasing text and improving clarity.
 
-The research work itself was mine. I chose the hypothesis and the papers, read the PDFs, and reviewed the expert annotation sheet and all supporting materials. I also extracted the data, assigned the evidence labels, worked out which differences come from measurement and which from meaning, and tested the deployed application.
+The research work itself was mine. I chose the hypothesis and the papers, read the PDFs, and reviewed the expert annotation sheet and all supporting materials. I also extracted the data, assigned the evidence labels, worked out which differences come from measurement and which from meaning.
 Quotes and page numbers were verified automatically against the PDF text (`scripts/verify_quotes.py`). Every interpretation is labelled as such in the data and the app. 
 
 ## Licence
