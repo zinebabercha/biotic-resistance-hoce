@@ -1,0 +1,1008 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-27",
+  "hypothesis": {
+    "id": "BR",
+    "name": "Biotic resistance hypothesis",
+    "definition_hik": "An ecosystem with high biodiversity is more resistant against non-native species than an ecosystem with lower biodiversity.",
+    "definition_source": "Hi Knowledge hypothesis network (book network, BR node), https://hi-knowledge.org/invasion-biology/ , viewed 2026-12-27",
+    "plain_language": "The more native species a place already has, the harder it should be for a newcomer species to get in, grow or become abundant.",
+    "network_counts": {
+      "total": 155,
+      "supported": 47,
+      "questioned": 81,
+      "undecided": 27,
+      "note": "Counts as displayed in the Hi Knowledge BR panel on 2026-12-27 (screen reading, not computed from the sheet)."
+    },
+    "expert_sheet": {
+      "file": "Hi-K_Biotic_resistance.xlsx (downloaded from the BR panel, 'download .xls')",
+      "tab": "Relevant papers",
+      "verdict_definitions": {
+        "Supported": "Evidence supports focal concept",
+        "Undecided": "Conflicting evidence, partly supporting and partly questioning focal concept",
+        "Questioned": "Evidence questions focal concept, either showing the opposite or absence of suggested relationship"
+      },
+      "verdict_definitions_source": "Cell note on header 'Supported/Undecided/Questioned' (row 3, column E), author: Jonathan Jeschke",
+      "measure_category_source": "Claim-level measure_category labels use the measure categories of the Hi Knowledge BR panel (website, viewed 2026-12-27). expert_annotation fields use the Excel sheet's own terms.",
+      "mapping_to_E": {
+        "Supported": "supports",
+        "Questioned": "contradicts",
+        "Undecided": "neutral"
+      }
+    }
+  },
+  "studies": [
+    {
+      "id": "fernandes2013",
+      "short": "Fernandes et al. 2013",
+      "citation": "Fernandes LFG, Teixeira MC, Thomaz SM (2013) Diversity and biomass of native macrophytes are negatively related to dominance of an invasive Poaceae in Brazilian sub-tropical streams. Acta Limnologica Brasiliensia 25(2): 202–209.",
+      "doi": "10.1590/S2179-975X2013000200011",
+      "url": "https://doi.org/10.1590/S2179-975X2013000200011",
+      "pdf_url": "https://scielo.br/j/alb/a/cpnCKgfRLnH64yQn6MVHvGm/?format=pdf&lang=en",
+      "licence": "Creative Commons (SciELO page states CC BY-NC 4.0 in the article body and CC BY 4.0 in the footer). Repository holds links and short quotes only.",
+      "page_scheme": "Journal pagination 202–209 (PDF page n = journal page 201 + n).",
+      "taxon": "Aquatic plants (invader: African signal grass Urochloa arrecta; natives: macrophytes)",
+      "design": "Observational, paired patches (space-for-time)",
+      "scale": "Patch (2–20 m²)",
+      "evidence_label": "neutral",
+      "expert_annotation": {
+        "sheet_row": 63,
+        "sheet_author_spelling": "Fernandez, L; Teixeira, M; Thomaz, S (the paper's first author is Fernandes)",
+        "verdict": "Undecided",
+        "biodiversity_measure": "Shannon index",
+        "biodiversity_measure_note": "Cell note (Simon Debille): 'Also abundance of native species'",
+        "resistance_measure": "Biomass of exotic species",
+        "habitat": "Freshwater",
+        "evidence_type": "QuantitativeS",
+        "design": "Observational or correlational",
+        "setting": "Field",
+        "continent": "South America"
+      },
+      "claims": [
+        {
+          "id": "fer-H1",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "The paper's own hypothesis is about the invader's effect on natives: invader establishment is negatively associated with native macrophyte success.",
+          "quote": "hypothesized that its establishment is negatively associated with the success of native aquatic macrophytes",
+          "loc": {
+            "page": "203",
+            "pdf_page": 2,
+            "section": "Introduction (last paragraph)"
+          }
+        },
+        {
+          "id": "fer-H2",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Biotic resistance enters only as an alternative explanation of the same pattern: the invader did less well where native plants were well developed.",
+          "quote": "the invasive species reached lower success in patches where native plants were well developed",
+          "loc": {
+            "page": "206",
+            "pdf_page": 5,
+            "section": "Discussion, paragraph 2"
+          }
+        },
+        {
+          "id": "fer-H3",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Authors state that their space-for-time design cannot tell impact from biotic resistance.",
+          "quote": "does not allow concluding whether an invasive species success causes negative impacts on native assemblages",
+          "loc": {
+            "page": "206",
+            "pdf_page": 5,
+            "section": "Discussion, paragraph 2"
+          }
+        },
+        {
+          "id": "fer-O1",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "grouping factor",
+          "text": "Design: 16 patches in 8 streams, one patch dominated and one not dominated by U. arrecta per stream; dominance is the grouping factor in paired t-tests.",
+          "quote": "In total 16 patches, which varied in size from approximately 2 to 20 m2, were surveyed",
+          "loc": {
+            "page": "203",
+            "pdf_page": 2,
+            "section": "Methods"
+          }
+        },
+        {
+          "id": "fer-O2",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "measured",
+          "measure_category": "Native species richness; Shannon index, evenness",
+          "text": "Native richness and Shannon diversity from a 1 × 1 m quadrat split into 25 cells; relative abundance = number of cells occupied.",
+          "quote": "calculated Shannon diversity values from the relative abundance of each taxa",
+          "loc": {
+            "page": "204–205",
+            "pdf_page": 4,
+            "section": "Methods"
+          }
+        },
+        {
+          "id": "fer-O3",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "measured",
+          "measure_category": "Abundance, biomass, cover",
+          "text": "Biomass: all above-water plants in a central 0.25 × 0.25 m square, separated by taxon, dried and weighed.",
+          "quote": "Only material that was above water surface was collected.",
+          "loc": {
+            "page": "203",
+            "pdf_page": 2,
+            "section": "Methods"
+          }
+        },
+        {
+          "id": "fer-O4",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "analysis",
+          "text": "Paired t-tests on taxa richness and biomass (STATISTICA 8); taxa accumulation curves (EstimateS) for sampling sufficiency.",
+          "quote": "we used paired t-tests with dominance or non-dominance of U. arrecta as the grouping factor",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Methods (end)"
+          }
+        },
+        {
+          "id": "fer-C1",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Eight sub-tropical streams in northwest Paraná State, Brazil, chosen from 20 visited because they had both patch types close together.",
+          "quote": "We found eight streams which shared both types of patches close to each other",
+          "loc": {
+            "page": "203",
+            "pdf_page": 2,
+            "section": "Methods",
+            "figure": "Figure 1 (map, p. 204)"
+          }
+        },
+        {
+          "id": "fer-C2",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Field note: in streams with well-preserved riparian vegetation, U. arrecta was not dominant or absent (data not shown); propagule pressure was not measured.",
+          "quote": "Despite the lack of information on propagule pressure in these streams",
+          "loc": {
+            "page": "207",
+            "pdf_page": 6,
+            "section": "Discussion, paragraph 6"
+          }
+        },
+        {
+          "id": "fer-E1",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Native richness: 3–5 taxa in non-dominated patches; native species absent in 7 of 8 dominated patches; paired t = –7.87, DF = 7, p < 0.001.",
+          "quote": "t = –7.87; DF = 7; p < 0.001",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Results",
+            "figure": "Figure 3A (p. 206)"
+          }
+        },
+        {
+          "id": "fer-E2",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Shannon index 0.76–1.33 in non-dominated patches; not computable in 7 of 8 dominated patches (0.8 in the remaining one).",
+          "quote": "Shannon diversity index varied from 0.76 to 1.33 in sites not dominated by U. arrecta.",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Results"
+          }
+        },
+        {
+          "id": "fer-E3",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Total biomass higher in dominated patches (449 ± 218 vs 113 ± 85 gDW/m²; t = 3.98, p = 0.005); native biomass also differed (t = 3.36, DF = 7, p = 0.01).",
+          "quote": "Total biomass difference between dominated and non-dominated locals was highly significant",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Results",
+            "figure": "Figure 3B (p. 206)"
+          }
+        },
+        {
+          "id": "fer-E4",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Authors' conclusion: the pattern is most likely impact by the invader, but biotic resistance remains a possible explanation.",
+          "quote": "biotic resistance by native communities could also be an explanation",
+          "loc": {
+            "page": "207",
+            "pdf_page": 6,
+            "section": "Discussion (conclusion paragraph)"
+          }
+        },
+        {
+          "id": "fer-I1",
+          "facet": "E",
+          "kind": "interpretation",
+          "confidence": "high",
+          "text": "My reading: the data are consistent with biotic resistance but cannot separate it from invader impact (the arrow could point either way), so the evidence is neutral with respect to the hypothesis. This matches the expert verdict 'Undecided'.",
+          "quote": null,
+          "loc": {
+            "page": "206",
+            "pdf_page": 5,
+            "section": "Discussion, paragraph 2"
+          }
+        },
+        {
+          "id": "fer-I2",
+          "facet": "E",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "Inconsistency in the paper: the Discussion mentions a t-test of Shannon diversity, but Results report no Shannon test, and the index could not be computed in 7 of 8 dominated patches. I treat Shannon as descriptive only.",
+          "quote": "t-test of taxa richness, Shannon diversity and plant biomass",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Discussion, paragraph 1"
+          }
+        },
+        {
+          "id": "fer-I3",
+          "facet": "O",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "My reading: the expert sheet codes the resistance measure as 'Biomass of exotic species', but the paper does not report invader biomass separately; it reports total biomass in dominated patches (mostly mono-specific U. arrecta stands). The sheet also spells the first author 'Fernandez'.",
+          "quote": "The highest values were found in the mono-specific stands of U. arrecta",
+          "loc": {
+            "page": "205",
+            "pdf_page": 4,
+            "section": "Results"
+          }
+        }
+      ],
+      "scale_rank": 1,
+      "pdf_pages": 9
+    },
+    {
+      "id": "gu2014",
+      "short": "Gu et al. 2014",
+      "citation": "Gu DE, Luo D, Xu M, Ma GM, Mu XD, Luo JR, Hu YC (2014) Species diversity defends against the invasion of Nile tilapia (Oreochromis niloticus). Knowledge and Management of Aquatic Ecosystems 414, 07.",
+      "doi": "10.1051/kmae/2014018",
+      "url": "https://doi.org/10.1051/kmae/2014018",
+      "pdf_url": "https://www.kmae-journal.org/articles/kmae/pdf/2014/03/kmae140013.pdf",
+      "licence": "Open access; '© ONEMA, 2014'; no Creative Commons licence stated on the article page. Repository holds links and short quotes only.",
+      "page_scheme": "Article-number pagination: 07p1 to 07p11 (PDF page n = 07pn).",
+      "taxon": "Fish (invader: Nile tilapia; natives: wild fish assemblage / four native carps)",
+      "design": "Field survey + mesocosm experiment",
+      "scale": "Mesocosm + 5 river sites",
+      "evidence_label": "supports",
+      "expert_annotation": {
+        "sheet_row": 71,
+        "verdict": "Supported",
+        "biodiversity_measure": "Number of native species",
+        "resistance_measure": "Biomass of exotic species",
+        "resistance_measure_note": "Cell note (Simon Debille): 'Proxy for biomass used by using weight ratio (including total weight)'",
+        "habitat": "Freshwater",
+        "evidence_type": "QuantitativeS",
+        "design": "Experimental",
+        "setting": "Lab/Field",
+        "continent": "Asia"
+      },
+      "claims": [
+        {
+          "id": "gu-H1",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "States biotic resistance as the prediction that more diverse communities resist exotic species.",
+          "quote": "Theory predicts that communities that are more diverse should be more resistant to exotic species",
+          "loc": {
+            "page": "07p1",
+            "pdf_page": 1,
+            "section": "Abstract"
+          }
+        },
+        {
+          "id": "gu-H2",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Re-scopes the hypothesis from preventing establishment to limiting an invader that is already established (its biomass and growth).",
+          "quote": "affect Nile tilapia populations that have been established",
+          "loc": {
+            "page": "07p3",
+            "pdf_page": 3,
+            "section": "Introduction (last paragraph)"
+          }
+        },
+        {
+          "id": "gu-H3",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Argues that testing effects on biomass and growth is a valid test of biotic resistance.",
+          "quote": "biomass and growth will also test the theory of biotic resistance",
+          "loc": {
+            "page": "07p2",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 2"
+          }
+        },
+        {
+          "id": "gu-O1",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "predictor",
+          "measure_category": "Native species richness",
+          "text": "Field predictor: number of fish species identified in the fishery catch per survey and per site.",
+          "quote": "Fishes were then identified and the number of species quantified.",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 1: Field survey"
+          }
+        },
+        {
+          "id": "gu-O2",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "response",
+          "measure_category": "Abundance, biomass, cover",
+          "text": "Field response: tilapia weight ratio (tilapia weight / weight of all fish caught) and total tilapia weight, used as biomass proxies; ratio log-transformed and analysed with linear regression.",
+          "quote": "The weight ratio and the total weight of Nile tilapia were used as a proxy of Nile tilapia biomass.",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 1: Field survey"
+          }
+        },
+        {
+          "id": "gu-O3",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "sampling",
+          "text": "Fish came from commercial fishing (gillnets and shrimp pots, same gear in all surveys); tilapia hybrids were counted as Nile tilapia.",
+          "quote": "such hybrids were counted as Nile tilapia",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 1: Field survey"
+          }
+        },
+        {
+          "id": "gu-O4",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "predictor (manipulated)",
+          "measure_category": "Native species richness",
+          "text": "Experiment: richness manipulated from 1 (tilapia only) to 5 species using four native carps, in outdoor mesocosms (450 L, each split into three 150 L systems, 20 fish per system), substitutive design, 3 replicates.",
+          "quote": "The experimental design was substitutive",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 2: Laboratory experiment"
+          }
+        },
+        {
+          "id": "gu-O5",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "response",
+          "measure_category": "Survival, growth, reproduction",
+          "text": "Experiment response: relative growth of tilapia over two weeks, (final - initial)/initial weight; compared by one-way ANOVA and linear/logistic regression.",
+          "quote": "The relative growth ((final g – initial g)/initial g) of Nile tilapia",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 2: Laboratory experiment"
+          }
+        },
+        {
+          "id": "gu-C1",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Five sites on the Pearl River and Jianjiang River systems, Guangdong, South China; 16 surveys between August 2011 and October 2013.",
+          "quote": "Fish were sampled 16 times in all between August 2011 and October 2013.",
+          "loc": {
+            "page": "07p3",
+            "pdf_page": 3,
+            "section": "Methods > Experiment 1",
+            "figure": "Figure 1 (map)"
+          }
+        },
+        {
+          "id": "gu-C2",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Mesocosms were outdoors and seeded with plankton from a local lake, run April to June 2013 (labelled a 'laboratory experiment').",
+          "quote": "The mesocosms were placed outside and seeded with algae and zooplankton from a local lake",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 2"
+          }
+        },
+        {
+          "id": "gu-C3",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "The invader is already established in these rivers; the authors argue abiotic limits (temperature, salinity) are not decisive here.",
+          "quote": "abiotic characteristics are not critical factors determining their invasion success",
+          "loc": {
+            "page": "07p8",
+            "pdf_page": 8,
+            "section": "Discussion, paragraph 1"
+          }
+        },
+        {
+          "id": "gu-C4",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Authors frame the two parts as two scales: mesocosms as small scale, field survey as large scale.",
+          "quote": "experiments in mesocosms on small spatial scales and field surveys on large spatial scales",
+          "loc": {
+            "page": "07p9",
+            "pdf_page": 9,
+            "section": "Discussion"
+          }
+        },
+        {
+          "id": "gu-E1",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Across the 5 sites (59, 51, 48, 32 and 25 species), tilapia weight ratio fell with species number: F = 254.8, P = 0.001, R² = 0.988.",
+          "quote": "linear regression F = 254.8, P = 0.001",
+          "loc": {
+            "page": "07p6",
+            "pdf_page": 6,
+            "section": "Results > Experiment 1",
+            "figure": "Figure 3"
+          }
+        },
+        {
+          "id": "gu-E2",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Across all 16 surveys, weight ratio fell with species number (F = 55.14, P < 0.001, R² = 0.798) and total tilapia catch fell too (F = 11.83, P = 0.004, R² = 0.458).",
+          "quote": "linear regression: F = 55.14, P < 0.001, R2 = 0.798",
+          "loc": {
+            "page": "07p6",
+            "pdf_page": 6,
+            "section": "Results > Experiment 1",
+            "figure": "Figures 4 and 5 (on 07p7)"
+          }
+        },
+        {
+          "id": "gu-E3",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Tilapia relative growth declined from 1.98 ± 0.11 (alone) to 0.38 ± 0.05 (5 species); ANOVA F(4,16) = 25.56, P < 0.001; linear regression F = 39.02, R² = 0.673.",
+          "quote": "Species richness had significant negative effects on the growth of Nile tilapia",
+          "loc": {
+            "page": "07p6",
+            "pdf_page": 6,
+            "section": "Results > Experiment 2",
+            "figure": "Figure 6 (on 07p8)"
+          }
+        },
+        {
+          "id": "gu-E4",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Authors' conclusion: the study supports biotic resistance.",
+          "quote": "our study supports the theory of",
+          "loc": {
+            "page": "07p1",
+            "pdf_page": 1,
+            "section": "Abstract (repeated in Discussion, 07p9)"
+          }
+        },
+        {
+          "id": "gu-I1",
+          "facet": "E",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "My reading: the 5-site regression (R² = 0.988) rests on 5 points, and sites differ in river, catch size and other unmeasured conditions; the 16 surveys are repeat visits to the same 5 sites, so they are not independent. The paper does not control for site environment in the field analysis. Internal inconsistency: the text on 07p6 pairs Meihua with 59 species and Zhaoqing with 25, but the weight ratios from Figure 2 (Meihua 28.93/51.50 = 0.56; Zhaoqing 4.08/325.93 = 0.0125) sit at about 25 and 59 species in Figure 3. The text list is in reverse order; read literally it would give a positive relationship. I follow the figure.",
+          "quote": null,
+          "loc": {
+            "page": "07p4–07p6",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 1; Results"
+          }
+        },
+        {
+          "id": "gu-I2",
+          "facet": "O",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "My reading: the weight ratio has native fish in its denominator, so a richer native catch can lower the ratio partly by arithmetic, not only by resisting tilapia. The total-weight result (R² = 0.458) is the cleaner field test.",
+          "quote": null,
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 1 (R equation)"
+          }
+        },
+        {
+          "id": "gu-I3",
+          "facet": "O",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "Unclear in the paper: it says the design was substitutive (20 fish per system) but also that the number of Nile tilapia was the same in each group. Both cannot hold if the 1-species treatment is tilapia only, so tilapia density may differ between treatments; lower growth with more species could partly reflect less intraspecific competition at low richness. The paper also reports relative growth in 'grams' while Figure 6 shows g/g.",
+          "quote": "the number of Nile tilapia and the total numbers of each species were the same in each group",
+          "loc": {
+            "page": "07p4",
+            "pdf_page": 4,
+            "section": "Methods > Experiment 2"
+          }
+        },
+        {
+          "id": "gu-I4",
+          "facet": "O",
+          "kind": "interpretation",
+          "confidence": "high",
+          "text": "Expert sheet note: row 71 records only 'Biomass of exotic species' as the resistance measure; the experiment's growth response (a 'Survival, growth, reproduction' measure category in the Hi Knowledge BR panel) is not captured in that row.",
+          "quote": null,
+          "loc": {
+            "page": "Expert sheet",
+            "section": "Relevant papers, row 71"
+          }
+        }
+      ],
+      "scale_rank": 2,
+      "pdf_pages": 11
+    },
+    {
+      "id": "leprieur2008",
+      "short": "Leprieur et al. 2008",
+      "citation": "Leprieur F, Beauchard O, Blanchet S, Oberdorff T, Brosse S (2008) Fish invasions in the world's river systems: when natural processes are blurred by human activities. PLoS Biology 6(2): e28.",
+      "doi": "10.1371/journal.pbio.0060028",
+      "url": "https://doi.org/10.1371/journal.pbio.0060028",
+      "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2225436/pdf/pbio.0060028.pdf",
+      "licence": "Creative Commons Attribution License (stated on p. 404).",
+      "correction": "Correction PLoS Biol 6(12): e322, doi:10.1371/journal.pbio.0060322 — only Dataset S1 was wrong; the notice states figures and analyses are not affected.",
+      "page_scheme": "Journal pagination 404–410 (PDF page n = journal page 403 + n).",
+      "taxon": "Fish (all non-native freshwater fish species)",
+      "design": "Observational, global comparative (macroecological)",
+      "scale": "Global (1,055 basins)",
+      "evidence_label": "contradicts",
+      "expert_annotation": {
+        "sheet_row": 95,
+        "verdict": "Questioned",
+        "biodiversity_measure": "Number of native species",
+        "resistance_measure": "Number of exotic species",
+        "habitat": "Freshwater",
+        "evidence_type": "QuantitativeS",
+        "design": "Observational or correlational",
+        "setting": "Field",
+        "continent": "North America, South America, Europe, Asia, Australia/Oceania, Africa"
+      },
+      "claims": [
+        {
+          "id": "lep-H1",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Defines biotic resistance as species-poor communities hosting more non-native species than species-rich ones, because rich communities are highly competitive.",
+          "quote": "species-poor communities will host more non-native species than species-rich communities",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 2 (continued)"
+          }
+        },
+        {
+          "id": "lep-H2",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Derives the testable prediction: a negative relationship between native and non-native species richness.",
+          "quote": "a negative relationship is expected between native and non-native species richness",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 2 (continued)"
+          }
+        },
+        {
+          "id": "lep-H3",
+          "facet": "H",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Restricts biotic resistance (and biotic acceptance) to the establishment and spread stages, unlike the human-activity hypothesis, and tests it against two competing hypotheses.",
+          "quote": "address only the establishment and spread stages",
+          "loc": {
+            "page": "404",
+            "pdf_page": 1,
+            "section": "Introduction, paragraph 2"
+          }
+        },
+        {
+          "id": "lep-O1",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "response",
+          "measure_category": "Non-native species richness",
+          "text": "Response: number of established non-native fish species per river basin; non-native = not historically present and forming self-reproducing populations.",
+          "quote": "that was successfully established, i.e., self-reproducing populations",
+          "loc": {
+            "page": "408",
+            "pdf_page": 5,
+            "section": "Materials and Methods > Databases"
+          }
+        },
+        {
+          "id": "lep-O2",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "predictor",
+          "measure_category": "Native species richness",
+          "text": "Predictor for biotic resistance: number of native fish species per basin (the same variable is also used for the biotic acceptance test).",
+          "quote": "the number of native species and the residuals from a GLM",
+          "loc": {
+            "page": "409",
+            "pdf_page": 6,
+            "section": "Materials and Methods > Modelling method"
+          }
+        },
+        {
+          "id": "lep-O3",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "covariates",
+          "text": "Controls: GDP, % urban area and population density as surrogates of propagule pressure and disturbance; basin area, altitudinal range and net primary productivity as environmental variables.",
+          "quote": "were used as quantitative surrogates for propagule pressure and habitat disturbance",
+          "loc": {
+            "page": "408",
+            "pdf_page": 5,
+            "section": "Materials and Methods > Databases"
+          }
+        },
+        {
+          "id": "lep-O4",
+          "facet": "O",
+          "kind": "paper",
+          "confidence": "high",
+          "variable_role": "analysis",
+          "text": "Analysis: Poisson GLM of non-native richness on the six other variables, then Spearman correlation of its residuals with native richness; plus hierarchical partitioning of independent effects. 597 of 1,055 basins had all variables.",
+          "quote": "We applied hierarchical partitioning to a subsample of 597 basins",
+          "loc": {
+            "page": "409",
+            "pdf_page": 6,
+            "section": "Materials and Methods > Modelling method"
+          }
+        },
+        {
+          "id": "lep-C1",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Global dataset: 9,968 fish species in 1,055 river basins covering more than 80% of Earth's surface, compiled from more than 400 sources of complete basin checklists.",
+          "quote": "1,055 basins covering more than 80% of Earth",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 3"
+          }
+        },
+        {
+          "id": "lep-C2",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "River basins are treated as isolated units for fish ('biogeographical islands'), which the authors argue lets natural and human factors be separated.",
+          "quote": "rivers are separated from one another by barriers insurmountable for freshwater fish",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 3"
+          }
+        },
+        {
+          "id": "lep-C3",
+          "facet": "C",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Human and environmental descriptors covary only weakly at the global extent (r < 0.35), which the authors use to separate their effects.",
+          "quote": "we found a weak covariation between environmental and",
+          "loc": {
+            "page": "407",
+            "pdf_page": 4,
+            "section": "Discussion, paragraph 3",
+            "table": "Table S1 (supplement)"
+          }
+        },
+        {
+          "id": "lep-E1",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Biotic resistance test: native richness vs residual non-native richness, rs = –0.034, p = 0.400 (n = 597); not significant.",
+          "quote": "was not significant after controlling for the effects of environmental conditions",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Results, paragraph 2",
+            "table": "Table 1 (p. 407), row 'Biotic resistance hypothesis'"
+          }
+        },
+        {
+          "id": "lep-E2",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Hierarchical partitioning: number of native species has an independent effect of 5.16% [3.57; 7.46], against 43.06% for GDP; the three human variables together exceed 70%.",
+          "quote": "The human factors had together the greatest independent effect",
+          "loc": {
+            "page": "405",
+            "pdf_page": 2,
+            "section": "Results, paragraph 3",
+            "table": "Table 2 (p. 407)"
+          }
+        },
+        {
+          "id": "lep-E3",
+          "facet": "E",
+          "kind": "paper",
+          "confidence": "high",
+          "text": "Authors' conclusion: biotic resistance cannot explain the global pattern; species-rich regional communities are not necessarily a barrier.",
+          "quote": "cannot explain the pattern of fish invasions observed",
+          "loc": {
+            "page": "406",
+            "pdf_page": 3,
+            "section": "Discussion, paragraph 2"
+          }
+        },
+        {
+          "id": "lep-I1",
+          "facet": "E",
+          "kind": "interpretation",
+          "confidence": "uncertain",
+          "text": "My reading: the hierarchical partitioning says native richness has a small but significant independent effect (the paper states each variable is significant) without giving its sign, while the directional test is null. So 'contradicts' here means 'no predicted negative relationship', not 'positive relationship'. This fits the sheet's definition of Questioned (absence of the suggested relationship).",
+          "quote": "Each variable display a significant independent effect.",
+          "loc": {
+            "page": "409",
+            "pdf_page": 6,
+            "section": "Materials and Methods > Modelling method"
+          }
+        },
+        {
+          "id": "lep-I2",
+          "facet": "H",
+          "kind": "interpretation",
+          "confidence": "high",
+          "text": "My reading: this tests resistance as a pattern across regional species pools, not as an interaction inside a local community. The authors themselves link their result to studies that do not find resistance at broad scales.",
+          "quote": "do not report biotic resistance at broad spatial scales",
+          "loc": {
+            "page": "406",
+            "pdf_page": 3,
+            "section": "Discussion, paragraph 2"
+          }
+        }
+      ],
+      "scale_rank": 3,
+      "pdf_pages": 7
+    }
+  ],
+  "comparison": [
+    {
+      "id": "M1",
+      "type": "measurement",
+      "dimension": "How native biodiversity is counted",
+      "studies": {
+        "gu2014": "Fish species identified in commercial catches (field); 1–5 species set by design (experiment)",
+        "leprieur2008": "Native fish species in complete basin checklists from >400 sources",
+        "fernandes2013": "Macrophyte taxa in a 1 × 1 m quadrat; Shannon index from cell occupancy"
+      },
+      "why": "All three estimate the same quantity, native diversity, with different instruments and sampling effort. Swapping one instrument for another changes precision and bias but not what the hypothesis says. The Hi Knowledge scheme codes two of the three as the same category ('Number of native species').",
+      "caveat": "Sampling effort differs a lot: one catch, a full checklist, or 1 m². Fernandes notes that the accumulation curve for non-dominated patches had not levelled off, so richness there is underestimated. Gu counts all species in the catch, tilapia included. In the experiment, richness 1–5 includes tilapia, so native richness is 0–4.",
+      "refs": [
+        "gu-O1",
+        "gu-O4",
+        "lep-O2",
+        "fer-O2"
+      ]
+    },
+    {
+      "id": "M2",
+      "type": "measurement",
+      "dimension": "Which abundance proxy is used for the invader",
+      "studies": {
+        "gu2014": "Weight ratio and total weight of tilapia in the catch (both reported)",
+        "leprieur2008": "(not used: counts species, not abundance)",
+        "fernandes2013": "Total biomass of dominated patches, mostly mono-specific U. arrecta"
+      },
+      "why": "Weight ratio vs total weight are two proxies for the same thing (invader biomass), and Gu reports that both give the same result. That is a pure measurement difference.",
+      "caveat": "Not fully neutral: the ratio has native biomass in its denominator (see gu-I2).",
+      "refs": [
+        "gu-O2",
+        "gu-I2",
+        "fer-I3"
+      ],
+      "quotes": [
+        {
+          "study": "gu2014",
+          "quote": "as an indicator of the biomass of Nile tilapia, and the same results were obtained",
+          "loc": {
+            "page": "07p9",
+            "pdf_page": 9,
+            "section": "Discussion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "type": "borderline",
+      "dimension": "Statistical test",
+      "studies": {
+        "gu2014": "Linear regression (field); ANOVA + regression (experiment)",
+        "leprieur2008": "Spearman correlation on residuals after removing human and environmental effects; hierarchical partitioning",
+        "fernandes2013": "Paired t-tests within streams"
+      },
+      "why": "Mostly measurement. But Leprieur's residual approach tests a conditional claim ('richness matters once human activity and environment are held constant'), while Gu's raw regressions test an unconditional one. A null partial effect and a strong raw effect can both be true, so the choice of controls moves into meaning.",
+      "refs": [
+        "lep-O4",
+        "lep-E1",
+        "gu-E1",
+        "fer-O4"
+      ]
+    },
+    {
+      "id": "S1",
+      "type": "meaning",
+      "dimension": "Invasion stage the hypothesis is about",
+      "studies": {
+        "gu2014": "After establishment: does diversity limit the biomass and growth of an invader already present?",
+        "leprieur2008": "Establishment: does diversity limit how many species become established?",
+        "fernandes2013": "Dominance: does the invader take over patches with fewer natives (or cause them)?"
+      },
+      "why": "These are three different claims. Biotic resistance to establishment can be false while resistance to growth after establishment is true, and the reverse. Gu explicitly widens the hypothesis to established invaders.",
+      "refs": [
+        "gu-H2",
+        "gu-H3",
+        "lep-H3",
+        "lep-O1",
+        "fer-H2"
+      ]
+    },
+    {
+      "id": "S2",
+      "type": "meaning",
+      "dimension": "What is resisted, and by what unit",
+      "studies": {
+        "gu2014": "One focal invader vs one local community",
+        "leprieur2008": "A whole regional pool of invaders vs a basin's fauna (many species, many introductions)",
+        "fernandes2013": "One focal invader vs one plant patch"
+      },
+      "why": "'A rich community suppresses this invader' (Gu, Fernandes) differs from 'rich regions accumulate fewer invaders' (Leprieur). The second includes how many species arrive, which human activity drives, so it is a statement about regional assembly, not local interaction.",
+      "refs": [
+        "lep-O1",
+        "lep-O3",
+        "lep-I2",
+        "gu-C1"
+      ]
+    },
+    {
+      "id": "S3",
+      "type": "meaning",
+      "dimension": "Spatial scale",
+      "studies": {
+        "gu2014": "Mesocosms (150 L) and 5 river sites",
+        "leprieur2008": "Global, basin-level",
+        "fernandes2013": "Patches of 2–20 m²"
+      },
+      "why": "The predicted sign of the native–exotic relationship is expected to change with scale (the 'invasion paradox': negative at small scales, often positive at large ones). Gu discusses this explicitly, and Leprieur places its null result among broad-scale studies. Scale here changes the hypothesis's prediction, not just its precision.",
+      "refs": [
+        "gu-C4",
+        "lep-I2"
+      ],
+      "quotes": [
+        {
+          "study": "gu2014",
+          "quote": "the relative contribution of resident diversity to invasion resistance varies across different spatial scales",
+          "loc": {
+            "page": "07p8",
+            "pdf_page": 8,
+            "section": "Discussion, paragraph 2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "type": "meaning",
+      "dimension": "Causal direction and design",
+      "studies": {
+        "gu2014": "Diversity manipulated in the experiment, so diversity → invader growth is tested directly",
+        "leprieur2008": "Observational; native richness as predictor with statistical controls",
+        "fernandes2013": "Observational; the arrow could run either way (invader → natives or natives → invader)"
+      },
+      "why": "Biotic resistance is a causal claim (diversity causes resistance). Only Gu's experiment fixes the direction. In Fernandes the same pattern is equally consistent with the opposite claim (invader impact), so the study cannot count for or against the hypothesis. That is why E = neutral.",
+      "refs": [
+        "gu-O4",
+        "fer-H1",
+        "fer-H3",
+        "fer-I1"
+      ]
+    },
+    {
+      "id": "S5",
+      "type": "meaning",
+      "dimension": "Mechanism and rival explanations",
+      "studies": {
+        "gu2014": "Mechanism left open ('variety of mechanisms'); no rival hypothesis tested",
+        "leprieur2008": "Mechanism = competition; tested against human activity and biotic acceptance",
+        "fernandes2013": "Rival = invader impact; also mentions riparian shading and native propagule supply"
+      },
+      "why": "How the hypothesis is framed against rivals changes its content. In Leprieur, BR becomes one share of explained variation competing with GDP. In Fernandes it competes with impact. In Gu it stands alone. A 'support' from Gu and a 'contradiction' from Leprieur therefore answer different questions.",
+      "refs": [
+        "lep-H1",
+        "lep-E2",
+        "fer-C2",
+        "fer-H2"
+      ],
+      "quotes": [
+        {
+          "study": "gu2014",
+          "quote": "Native communities prevent invasions through a variety of mechanisms",
+          "loc": {
+            "page": "07p2",
+            "pdf_page": 2,
+            "section": "Introduction, paragraph 2"
+          }
+        }
+      ]
+    }
+  ],
+  "comparison_summary": {
+    "measurement_only": [
+      "M1",
+      "M2"
+    ],
+    "borderline": [
+      "M3"
+    ],
+    "meaning": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "takeaway": "The three studies disagree less than their E labels suggest. Gu's support is for local, post-establishment suppression of one invader. Leprieur's contradiction is about global, regional-pool establishment once human pressure is controlled. Fernandes cannot fix the causal direction. The expert scheme's two measure axes capture M1 and M2 but not the stage, unit, scale or causal design (S1 to S5), and those are what decide whether the results really conflict."
+  }
+}
